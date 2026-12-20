@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  background: #000000;
+  overflow: hidden;
+  font-family: monospace;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#stage {
+  position: relative;
+  width: min(100vw, 177.78vh);
+  aspect-ratio: 16 / 9;
+  box-shadow: 0 0 60px rgba(0, 204, 102, 0.14), 0 0 0 2px #0b3a1e;
+}
+
+canvas#game {
+  display: block;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  background: #000000;
+}
+
+/* ---------- touch controls ---------- */
+.touch-controls {
+  display: none;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+body.touch[data-game-state="playing"] .touch-controls,
+body.touch[data-game-state="paused"] .touch-controls {
+  display: block;
+}
+
+.touch-controls button {
+  pointer-events: auto;
+  touch-action: none;
+  color: #00cc66;
+  background: rgba(0, 0, 0, 0.62);
+  border: 2px solid rgba(0, 204, 102, 0.8);
+  font-family: monospace;
+  font-weight: bold;
+  border-radius: 14%;
+  outline: none;
+  text-shadow: 0 1px 0 #000;
+}
+
+.touch-controls button.active {
+  color: #b8ffc4;
+  background: rgba(0, 204, 102, 0.35);
+  border-color: #b8ffc4;
+}
+
+.dpad {
+  position: absolute;
+  left: 2.5%;
+  bottom: 5%;
+  width: 25%;
+  aspect-ratio: 1 / 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 4%;
+}
+
+.pad {
+  width: 100%;
+  height: 100%;
+  font-size: clamp(10px, 2.1vh, 22px);
+}
+
+.pad.up { grid-column: 2; grid-row: 1; }
+.pad.left { grid-column: 1; grid-row: 2; }
+.pad.right { grid-column: 3; grid-row: 2; }
+.pad.down { grid-column: 2; grid-row: 3; }
+
+.pausebtn {
+  position: absolute;
+  right: 3%;
+  top: 3%;
+  width: 9%;
+  aspect-ratio: 1 / 1;
+  font-size: clamp(10px, 1.8vh, 20px);
+}

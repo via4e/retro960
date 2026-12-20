@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#000000">
+  <title>JUJA SNAKE 960 — Retro Arcade Remake</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect width='16' height='16' fill='%23000000'/%3E%3Crect x='2' y='7' width='12' height='6' fill='%2300cc44'/%3E%3Crect x='2' y='7' width='12' height='1' fill='%235cff7a'/%3E%3Crect x='10' y='8' width='2' height='2' fill='%23ffffff'/%3E%3Crect x='11' y='9' width='1' height='1' fill='%23000000'/%3E%3Crect x='14' y='9' width='2' height='1' fill='%23e02020'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="stage">
+    <canvas id="game" width="960" height="540" aria-label="Juja Snake arcade game"></canvas>
+    <div class="touch-controls">
+      <div class="dpad">
+        <button class="pad up" data-act="up" aria-label="Move up">&#9650;</button>
+        <button class="pad left" data-act="left" aria-label="Move left">&#9664;</button>
+        <button class="pad right" data-act="right" aria-label="Move right">&#9654;</button>
+        <button class="pad down" data-act="down" aria-label="Move down">&#9660;</button>
+      </div>
+      <button class="pausebtn" data-act="pause" aria-label="Pause">II</button>
+    </div>
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
