@@ -6,7 +6,7 @@ You are an expert Canvas game developer. Build a complete standalone Arkanoid cl
 ## Canvas
 - Fixed full HD resolution 1920x1080
 - Each game pixel is a block of 4 physical pixels arranged in a square.
-- The gaming resolution in gaming pixels is 960x540, proportional to physical 1920x1080
+- The gaming resolution in gaming pixels is 960x540, proportional to physical 1920ч1080
 
 ## Style
 - Retro pixel art graphics
