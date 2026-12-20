@@ -19,7 +19,8 @@ While balancing nostalgic constraints with modern player expectations. It focuse
 
 # Stack
 - Vanilla HTML5, CSS3 and JavaScript (ES modules), rendered on one fixed 960x540 canvas scaled to 1920x1080.
-- No game framework or runtime dependencies; all art, fonts, music and sound effects are generated procedurally in code.
+- No game framework or runtime dependencies; 
+- If reference art, graphic, fonts and audio files are missing, generate the ones that are lacking.
 - Built and served with Vite (Node.js 20.19+ / 22.12+) through npm scripts.
 
 ## Development mode
