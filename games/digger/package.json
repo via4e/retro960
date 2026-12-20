@@ -1,0 +1,16 @@
+{
+  "name": "digger-960",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Retro arcade Digger remake at 960x540, running on a 1920x1080 pixel grid",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "prod": "vite build && vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4"
+  }
+}
